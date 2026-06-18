@@ -1,0 +1,31 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [0.0.0][0.0.0] - *Introduction and environment setup*
+  Configuración inicial del proyecto y creación de la clase principal con el código genérico "¡Hola Mundo!".
+
+## [0.1.0][0.1.0] - *Game loop initial setup*
+  Implementación inicial del 'game loop' o bucle principal del juego, encargado de coordinar la actualización y representación del estado del juego durante su ejecución.
+
+## [0.1.1][0.1.1] - *Game loop improvement, FPS control*
+  Mejora de la implementación del 'game loop' o bucle principal del juego, incorporando un limitador de 'frames per second' (FPS) para mantener una tasa de refresco constante de 60 imágenes por segundo, garantizar una ejecución estable y consistente.
+
+## [0.2.0][0.2.0] - *Game window implementation*
+  Implementación de la ventana principal del juego, configuración del doble búfer (double buffering) y mecanismo de actualización de la pantalla.
+
+## [0.2.1][0.2.1] - *Game window implementation, testing values*
+  Pruebas iniciales sobre la ventana principal del juego para validar su correcto funcionamiento y verificar la aplicación de los parámetros de configuración establecidos.
+
+## [0.3.0][0.3.0] - *Renderer implementation*
+  Implementación inicial del 'renderer' o sistema de renderizado, responsable de la manipulación del DataBuffer y de la representación directa de píxeles en la ventana de juego.
+
+[0.0.0]: https://github.com/Jperezpaino/tutorial-2d-java-game-engine-majoolwip/releases/tag/0.0.0
+[0.1.0]: https://github.com/Jperezpaino/tutorial-2d-java-game-engine-majoolwip/releases/tag/0.1.0
+[0.1.1]: https://github.com/Jperezpaino/tutorial-2d-java-game-engine-majoolwip/releases/tag/0.1.1
+[0.2.0]: https://github.com/Jperezpaino/tutorial-2d-java-game-engine-majoolwip/releases/tag/0.2.0
+[0.2.1]: https://github.com/Jperezpaino/tutorial-2d-java-game-engine-majoolwip/releases/tag/0.2.1
+[0.3.0]: https://github.com/Jperezpaino/tutorial-2d-java-game-engine-majoolwip/releases/tag/0.3.0
